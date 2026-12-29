@@ -4,6 +4,8 @@ __pycache__/
 venv/
 .env
 *.sav
+!verification/data.sav
+!verification/data_revised.sav
 *.tmp
 .DS_Store
 Thumbs.db
