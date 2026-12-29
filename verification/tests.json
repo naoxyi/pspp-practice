@@ -1,0 +1,58 @@
+{
+  "remote": {
+    "seconds": 0.0237,
+    "exit": 0,
+    "stderr": "",
+    "stdout": ""
+  },
+  "roundtrip": {
+    "seconds": 0.0116,
+    "exit": 0,
+    "stderr": "",
+    "stdout": ""
+  },
+  "revision": {
+    "seconds": 0.0146,
+    "exit": 0,
+    "stderr": "",
+    "stdout": ""
+  },
+  "missing": {
+    "seconds": 0.0105,
+    "exit": 0,
+    "stderr": "",
+    "stdout": ""
+  },
+  "repeat": [
+    {
+      "seconds": 0.0632,
+      "exit": 0,
+      "stderr": "",
+      "stdout": ""
+    },
+    {
+      "seconds": 0.0591,
+      "exit": 0,
+      "stderr": "",
+      "stdout": ""
+    },
+    {
+      "seconds": 0.0502,
+      "exit": 0,
+      "stderr": "",
+      "stdout": ""
+    }
+  ],
+  "repeat_text_equal": true,
+  "repeat_graphs_equal": true,
+  "csv_equal": true,
+  "baseline_sha256": "6a70677e160a4cb0d22a1508e02daf3271efef6b04b68e324bd593bf6a15593c",
+  "remote_sha256": "6a70677e160a4cb0d22a1508e02daf3271efef6b04b68e324bd593bf6a15593c",
+  "files": {
+    "data.sav": 587,
+    "data_revised.sav": 587,
+    "roundtrip.csv": 87,
+    "output.pdf": 21585
+  },
+  "permissions": "0o644"
+}
